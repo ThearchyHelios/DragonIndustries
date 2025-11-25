@@ -2,6 +2,9 @@ require "entitytracker"
 --require "eventhandling"
 
 function initGlobal(markDirty)
+	if not global then
+		global = {}
+	end
 	if not global.dragonindustries then
 		global.dragonindustries = {}
 	end
